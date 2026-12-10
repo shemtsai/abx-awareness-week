@@ -1,5 +1,6 @@
 // The "Learn more" page. Content and styles live in learn.html; this loads the site's fonts and base styles and counts the visit.
 import './style.css';
+import './abxillion.js';
 import '@fontsource/atkinson-hyperlegible/400.css';
 import '@fontsource/atkinson-hyperlegible/700.css';
 import '@fontsource-variable/bricolage-grotesque/opsz.css';
