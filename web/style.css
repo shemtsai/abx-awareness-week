@@ -353,13 +353,16 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .abxi-pop h2 span { color: #E0B341; white-space: nowrap; }
 .abxi-pop .abxi-go { white-space: normal; text-align: center; }
 .abxi-pop p { margin: 0 0 12px; }
+.abxi-games { list-style: none; margin: 0 0 4px; padding: 0; display: grid; gap: 8px; }
+.abxi-games li { background: rgba(255, 255, 255, .08); border-left: 4px solid #E0B341; border-radius: 10px; padding: 9px 12px; line-height: 1.35; }
+.abxi-games b { display: block; font-family: var(--display); font-size: 1.05rem; }
+.abxi-games span { font-size: .93rem; }
+.abxi-credit { margin: 14px 0 0 !important; font-size: .82rem; color: #A9C2C0; }
 .abxi-pop b, .abxi-pop em { color: var(--disk); }
 .abxi-kicker { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; color: var(--agar); }
-.abxi-beta { display: inline-block; margin-left: 6px; padding: 2px 9px; border-radius: 999px; background: rgba(241, 223, 174, .18);
-  letter-spacing: .04em; font-size: .72rem; }
 .abxi-x { position: absolute; top: 10px; right: 14px; background: none; border: 0; color: #A9C2C0; font-size: 1.9rem; line-height: 1; cursor: pointer; }
 .abxi-x:hover { color: var(--disk); }
-.abxi-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin-top: 20px; }
+.abxi-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 16px; }
 .abxi-stay { background: none; border: 0; color: var(--agar); font: 700 .95rem var(--body); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 6px 0; }
 @media (prefers-reduced-motion: no-preference) {
   .abxi-pop[open] { animation: abxi-in .25s ease-out; }

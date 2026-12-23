@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check:promo": "node scripts/check-promo.mjs"
   },
   "devDependencies": {
     "vite": "^8.3.8"
