@@ -9,13 +9,15 @@ const GAMES = [
   { name: 'ABX Escape Room', emoji: '🔐', path: '/escape-room', tag: 'Crack stewardship case files to escape the ID ward.', time: '~20-40 min' },
 ];
 const HUB = `${ORIGIN}/arcade${UTM}`;
+const ASP = 'https://asp-resources.vercel.app'; // stewardship resources hub
 
 const banner = document.createElement('div');
 banner.className = 'abxi-banner';
 banner.innerHTML = `
   <p><strong>Antibiotic Awareness Week has ended, but this site is staying up.</strong>
   Want more? Play free daily ID games at <b>ABX Arcade</b>.</p>
-  <a class="abxi-go" href="${HUB}" target="_blank" rel="noopener">Open ABX Arcade &rarr;</a>`;
+  <a class="abxi-go" href="${HUB}" target="_blank" rel="noopener">Open ABX Arcade &rarr;</a>
+  <a class="abxi-asp" href="${ASP}" target="_blank" rel="noopener">ASP resources</a>`;
 document.body.prepend(banner);
 
 const dlg = document.createElement('dialog');
@@ -34,7 +36,8 @@ dlg.innerHTML = `
   <div class="abxi-actions">
     <a class="abxi-go" href="${HUB}" target="_blank" rel="noopener">Open ABX Arcade</a>
     <button type="button" class="abxi-stay">Keep playing here</button>
-  </div>`;
+  </div>
+  <p class="abxi-more">Looking for stewardship references and tools? <a href="${ASP}" target="_blank" rel="noopener">ASP resources</a></p>`;
 document.body.append(dlg);
 
 const close = () => dlg.close();

@@ -346,6 +346,9 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .abxi-go { display: inline-block; font-weight: 700; text-decoration: none; padding: 10px 20px; border-radius: 999px;
   background: #E0B341; color: var(--teal); white-space: nowrap; transition: filter .15s; }
 .abxi-go:hover { filter: brightness(1.08); }
+.abxi-asp { font-weight: 700; color: var(--teal); text-underline-offset: 3px; white-space: nowrap; }
+.abxi-more { margin: 16px 0 0 !important; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, .12); font-size: .9rem; }
+.abxi-more a { color: #E0B341; font-weight: 700; text-underline-offset: 3px; }
 .abxi-pop { width: min(560px, calc(100vw - 32px)); border: 0; border-radius: 18px; padding: 28px 28px 24px;
   background: var(--teal); color: #D6E4E2; box-shadow: 0 20px 60px rgba(0, 0, 0, .35); }
 .abxi-pop::backdrop { background: rgba(15, 30, 34, .55); }
@@ -382,4 +385,5 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   .abxi-pop { padding-top: 18px; padding-bottom: 12px; }
   .abxi-games { gap: 6px; } .abxi-games a { padding: 6px 10px; min-height: 48px; gap: 10px; } .abxi-games small { font-size: .78rem; line-height: 1.2; }
   .abxi-ic { font-size: 1.35rem; } .abxi-pop .abxi-go { padding: 8px 18px; } .abxi-stay { padding: 2px 0; }
+  .abxi-more { margin-top: 10px !important; padding-top: 8px; font-size: .82rem; }
 }
